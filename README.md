@@ -1,10 +1,5 @@
 <h1 align="center">Hey there, I'm Jeffrey! 👋</h1>
 
-<p align="center">
-  Full-Stack Engineer passionate about building innovative, scalable solutions.<br/>
-  I enjoy turning complex problems into clean, elegant code.
-</p>
-
 ---
 
 ### 👨‍💻 About Me
